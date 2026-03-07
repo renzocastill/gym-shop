@@ -1,33 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Delta Centro de Entrenamiento</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
 <body>
 
-<header>
-   <link rel="stylesheet" href="css/style.css">
-  <h1>Delta Centro de Entrenamiento</h1>
+<header class="header">
+  <img src="data/img/delta.png" alt="Logo del centro de entrenamiento" class="logo">
+  <h1>DELT△ Centro de Entrenamiento</h1>
 </header>
 
 <main class="contenedor">
+<section class="productos-seccion"> 
+<input
+type="text"
+id="buscador"
+placeholder="Buscar productos..."
+class="buscador"
+/>
 
+<section id="productos" class="grid-productos"></section>
+</section>
+<aside class="carrito">
 
-  <section id="productos" class="grid-productos"></section>
+<h2>Tu carrito</h2>
 
-  <aside class="carrito">
-    <h2>Tu carrito</h2>
-    <ul id="listaCarrito"></ul>
-    <p>Total: $<span id="total">0</span></p>
+<ul id="listaCarrito"></ul>
 
- <div id="mensajeCarrito" class="mensaje"></div>
+<p>Total: $<span id="total">0</span></p>
+<p>Total productos: <span id="cantidadProductos">0</span></p>
 
-    <button id="btnFinalizar" class="btn-finalizar">
-  Finalizar compra
+<div id="mensajeCarrito" class="mensaje"></div>
+
+<button id="btnFinalizar" class="btn-finalizar">
+Finalizar compra
 </button>
- 
-  </aside>
+
+</aside>
 
 </main>
 
-<script src="js/data.js"></script>
-<script src="js/carrito.js"></script>
 <script src="js/main.js"></script>
-
+<script src="js/carrito.js"></script>
 
 </body>
+</html>

@@ -120,3 +120,40 @@ button:hover {
   font-weight: bold;
   min-height: 24px;
 }
+
+.buscador{
+  width:100%;
+  max-width: 500px;
+  padding:10px 15px;
+  margin-bottom: 20px;
+  border-radius:8px;
+  border:none;
+  outline: none;
+}
+
+.productos-seccion{
+  display: flex;
+  flex-direction: column;
+}
+
+.producto-img{
+  width:150px;
+  height:150px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/*LOGO*/
+.header{
+  display:flex;
+  justify-content: center;
+  align-items:center;
+  gap:15px;
+  margin-bottom: 20px;
+}
+
+.logo{
+  width:60px;
+  height:60px;
+  object-fit:contain;
+}

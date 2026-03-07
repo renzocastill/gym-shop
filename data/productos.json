@@ -1,0 +1,56 @@
+[
+  {
+    "id":1,
+    "nombre":"Proteína Whey",
+    "precio":32000,
+    "imagen": "data/img/wheyprotein.webp"
+  },
+  {
+    "id":2,
+    "nombre":"Creatina",
+    "precio":27000,
+    "imagen": "data/img/creatina.webp"
+  },
+  {
+    "id":3,
+    "nombre":"Guantes de entrenamiento",
+    "precio":15000,
+    "imagen": "data/img/guantes.avif"   
+  },
+  {
+    "id":4,
+    "nombre":"Cinturón lumbar",
+    "precio":20000,
+    "imagen": "data/img/cinturon.jpg"
+  },
+  {
+    "id":5,
+    "nombre":"Botella deportiva",
+    "precio":7000,
+    "imagen": "data/img/botella.png"
+  },
+  {
+    "id":6,
+    "nombre":"Pack 20 Clases de CrossFit",
+    "precio":35000,
+    "imagen": "data/img/crossfit.jpeg"
+  },
+  {
+    "id":7,
+    "nombre":"Pack 16 Clases de CrossFit",
+    "precio":30000,
+    "imagen": "data/img/crossfit2.jpg"
+  },
+  {
+    "id":8,
+    "nombre":"Membresía mensual: Actividad Libre",
+    "precio":40000,
+    "imagen": "data/img/delta.png"
+  },
+  {
+    "id":9,
+    "nombre":"Membresía Anual: Actividad Libre (32% de descuento)",
+    "precio":320000,
+    "imagen": "data/img/anual.png"
+    }
+]
